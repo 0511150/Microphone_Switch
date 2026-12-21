@@ -1,0 +1,9 @@
+/MicrophoneSwitch.exe
+/self-test-result.txt
+/ui-preview.png
+/NAudio.1.10.0.zip
+/vendor/**
+!/vendor/NAudio/
+!/vendor/NAudio/lib/
+!/vendor/NAudio/lib/net35/
+!/vendor/NAudio/lib/net35/NAudio.dll
